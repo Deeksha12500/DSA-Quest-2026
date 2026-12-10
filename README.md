@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2097-valid-arrangement-of-pairs) |
+| [2295-replace-elements-in-an-array](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2301-match-substring-after-replacement) |
 ## Depth-First Search
 |  |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2301-match-substring-after-replacement) |
 ## String
 |  |
@@ -38,4 +40,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2301-match-substring-after-replacement) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
