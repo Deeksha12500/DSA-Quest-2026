@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/1844-replace-all-digits-with-characters) |
 | [2301-match-substring-after-replacement](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2301-match-substring-after-replacement) |
 ## String Matching
 |  |
