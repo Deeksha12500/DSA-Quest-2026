@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2301-match-substring-after-replacement) |
@@ -58,4 +59,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
