@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2295-replace-elements-in-an-array) |
@@ -12,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2097-valid-arrangement-of-pairs) |
 ## Graph Theory
 |  |
@@ -66,5 +68,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
