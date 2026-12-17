@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0287-find-the-duplicate-number](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0287-find-the-duplicate-number) |
 | [1992-find-all-groups-of-farmland](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2097-valid-arrangement-of-pairs) |
@@ -81,4 +82,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Two Pointers
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0287-find-the-duplicate-number) |
+## Binary Search
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0287-find-the-duplicate-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
