@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0617-merge-two-binary-trees](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0617-merge-two-binary-trees) |
 | [1992-find-all-groups-of-farmland](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2097-valid-arrangement-of-pairs) |
 ## Graph Theory
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0617-merge-two-binary-trees](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0617-merge-two-binary-trees) |
 | [1992-find-all-groups-of-farmland](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/1992-find-all-groups-of-farmland) |
 ## Enumeration
 |  |
@@ -102,4 +104,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0287-find-the-duplicate-number) |
+## Tree
+|  |
+| ------- |
+| [0617-merge-two-binary-trees](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0617-merge-two-binary-trees) |
+## Binary Tree
+|  |
+| ------- |
+| [0617-merge-two-binary-trees](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0617-merge-two-binary-trees) |
 <!---LeetCode Topics End-->
