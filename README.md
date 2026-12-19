@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0053-maximum-subarray) |
 | [0287-find-the-duplicate-number](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0287-find-the-duplicate-number) |
 | [1992-find-all-groups-of-farmland](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0053-maximum-subarray) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Matrix
@@ -112,4 +114,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0617-merge-two-binary-trees](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0617-merge-two-binary-trees) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
