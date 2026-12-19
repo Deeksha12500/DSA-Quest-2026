@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0053-maximum-subarray) |
+| [0283-move-zeroes](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0287-find-the-duplicate-number) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/1992-find-all-groups-of-farmland) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0283-move-zeroes](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0287-find-the-duplicate-number) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Binary Search
