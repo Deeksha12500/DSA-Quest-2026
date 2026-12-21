@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0053-maximum-subarray) |
 | [0283-move-zeroes](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0287-find-the-duplicate-number) |
@@ -42,11 +43,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0049-group-anagrams) |
 | [2295-replace-elements-in-an-array](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2301-match-substring-after-replacement) |
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0049-group-anagrams) |
 | [1844-replace-all-digits-with-characters](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
@@ -70,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0049-group-anagrams) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
