@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0287-find-the-duplicate-number) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0169-majority-element) |
 | [2295-replace-elements-in-an-array](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0169-majority-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
@@ -134,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0169-majority-element) |
 ## Stack
 |  |
 | ------- |
@@ -145,5 +149,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0169-majority-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
