@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0169-majority-element) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/1796-second-largest-digit-in-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2301-match-substring-after-replacement) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/0049-group-anagrams) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Deeksha12500/DSA-Quest-2026/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
